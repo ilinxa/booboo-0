@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">booboo</string>
+    <string name="accessibility_service_description">booboo reads text from the currently focused input field, sends it to a user-configured webhook endpoint, and offers to replace the text with the response. No data is collected or stored beyond your configured webhook URL.</string>
+
+    <!-- MainActivity -->
+    <string name="header_title">booboo</string>
+    <string name="header_subtitle">AI-powered text assistant overlay</string>
+
+    <!-- Webhook Settings -->
+    <string name="section_webhook_settings">Webhook Settings</string>
+    <string name="hint_webhook_url">https://your-webhook.com/endpoint</string>
+    <string name="hint_input_field">JSON key name (default: text)</string>
+    <string name="hint_output_field">Dot notation (e.g. choices.0.message.content)</string>
+    <string name="hint_headers">One per line: Key: Value</string>
+    <string name="hint_timeout">Seconds (default: 30)</string>
+    <string name="btn_save">Save Settings</string>
+    <string name="btn_test">Test Connection</string>
+
+    <!-- Service Status -->
+    <string name="section_service_status">Accessibility Service</string>
+    <string name="status_enabled">Enabled ✓</string>
+    <string name="status_disabled">Disabled ✗</string>
+    <string name="btn_enable_service">Enable Accessibility Service</string>
+
+    <!-- Android 13+ Setup -->
+    <string name="section_setup_title">Setup for Android 13+</string>
+    <string name="setup_instructions">1. Try to enable the Accessibility Service (it will get blocked — this triggers the flag)\n\n2. Go to Settings → Apps → booboo\n\n3. Tap the three-dot menu (⋮) → \"Allow restricted settings\"\n\n4. Authenticate with PIN/fingerprint\n\n5. Return to Accessibility Settings and enable\n\nNote: If installed via ADB, this step is not needed.</string>
+    <string name="samsung_note">Samsung One UI 6+ users: disable Auto Blocker first (Settings → Security → Auto Blocker → Off)</string>
+
+    <!-- Toasts -->
+    <string name="toast_tap_field">Tap a text field first</string>
+    <string name="toast_type_something">Type something first</string>
+    <string name="toast_replace_failed">Couldn\'t replace text — use Copy instead</string>
+    <string name="toast_copied">Copied to clipboard</string>
+    <string name="toast_settings_saved">Settings saved</string>
+    <string name="toast_invalid_url">Please enter a valid webhook URL (http:// or https://)</string>
+    <string name="toast_testing">Testing…</string>
+</resources>
